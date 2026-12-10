@@ -80,7 +80,7 @@ export function ContactSection() {
         console.log("Successfully saved enquiry to Firebase collection 'enquiries'");
       } catch (firestoreError) {
         console.warn("Firestore Web SDK write warning, attempting Firestore REST API fallback:", firestoreError);
-        const restEndpoint = "https://firestore.googleapis.com/v1/projects/jbroadlines/databases/(default)/documents/enquiries";
+        const restEndpoint = "https://firestore.googleapis.com/v1/projects/jb-roadlines/databases/(default)/documents/enquiries";
         const restRes = await fetch(restEndpoint, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
